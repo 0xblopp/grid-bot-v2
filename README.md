@@ -22,21 +22,14 @@ Il combine deux stratégies puissantes (Grid Trading & EMA Cross) fonctionnant e
 
 Le projet contient deux scripts principaux, selon la paire que vous souhaitez trader avec le Grid :
 
-### 1\. `real_bot_grid_sol.py` (Stratégie A)
-
-  * **GRID sur SOL-USD-PERP :**
-      * Marge de base : $50 (x30 Levier = $1500 position initiale).
-      * 10 Niveaux, Espacement 0.10%.
-  * **EMA Cross sur BTC-USD-PERP :**
-      * Mode "Sniper" (Marge $500, x20 Levier).
-      * Take Profit +10% / Stop Loss -5%.
-
-### 2\. `real_bot_grid_btc.py` (Stratégie B)
+### 1\. `bot-grid-v2.py` (modifier le .env BTC-USD-PERP pour ajuster votre stratégie)
 
   * **GRID sur BTC-USD-PERP :**
-      * Même configuration Grid (Marge $50, x30, Martingale).
+      * Marge de base : $29 (x40 Levier)
+      * 10 Niveaux, Espacement 0.10%.
   * **EMA Cross sur SOL-USD-PERP :**
-      * Même configuration Sniper.
+      * Mode "Sniper" (Marge $200, x40 Levier).
+      * Take Profit +30% / Stop Loss -25%.
 
 ## ⚙️ Installation
 
@@ -81,17 +74,7 @@ L2_PRIVATE_KEY=0x_VOTRE_CLE_PRIVEE_PARADEX
 
 Lancez simplement le script correspondant à la stratégie de votre choix :
 
-**Pour lancer le Grid sur SOL :**
-
-```bash
-python real_bot_grid_sol.py
-```
-
-**Pour lancer le Grid sur BTC :**
-
-```bash
-python real_bot_grid_btc.py
-```
+python grid-bot-v2.py
 
 ## 📊 Interface (Dashboard)
 
